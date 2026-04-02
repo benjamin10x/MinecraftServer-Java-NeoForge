@@ -1,0 +1,38 @@
+# Runtime y archivos generados por el contenedor
+data/.cache/
+data/.local/
+data/.mixin.out/
+data/.neoforge-manifest.json
+data/.rcon-cli.env
+data/.rcon-cli.yaml
+data/.run-neoforge.env
+data/crash-reports/
+data/dynamic-data-pack-cache/
+data/libraries/
+data/local/
+data/logs/
+data/mods/
+data/moonlight-global-datapacks/
+data/trees/
+data/run.bat
+data/run.sh
+
+# Mundo y datos de jugadores
+data/world/
+data/banned-ips.json
+data/banned-players.json
+data/ops.json
+data/usercache.json
+data/usernamecache.json
+data/whitelist.json
+
+# Archivos locales o regenerables
+data/eula.txt
+
+# Exportaciones locales
+*.zip
+
+# Mods locales: conservar solo la estructura de carpetas
+*.jar
+!mods-cliente/.gitkeep
+!mods-server/.gitkeep
